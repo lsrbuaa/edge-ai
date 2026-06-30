@@ -1,0 +1,35 @@
+# Local source material is intentionally excluded from the public repository.
+material/
+
+# Raw research inputs and captured pages should not be committed.
+*.doc
+*.docx
+*.pdf
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+*.zip
+*.7z
+*.rar
+*.html
+*.htm
+
+# OS and editor noise.
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Build and cache outputs.
+.cache/
+dist/
+build/
+site/
+node_modules/
+__pycache__/
+*.pyc
+
