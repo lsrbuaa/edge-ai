@@ -13,6 +13,7 @@
 5. [优化方法](docs/04-optimization.md)：量化、KV Cache、LoRA 与硬件后端的优先级。
 6. [端云协同](docs/05-edge-cloud.md)：决定任务在端上跑、云上跑，还是混合执行。
 7. [本地 API](docs/06-local-api.md)：把端侧模型封装成稳定服务接口。
+8. [部署深度调研](docs/10-deployment-deep-research.md)：按 11 个课题重做的端侧大模型部署研究。
 
 ## 研究范围
 
@@ -54,4 +55,3 @@
 
 Unless otherwise noted, the content in this repository is licensed under
 [CC BY 4.0](LICENSE).
-

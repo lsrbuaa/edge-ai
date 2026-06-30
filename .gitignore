@@ -26,10 +26,10 @@ desktop.ini
 
 # Build and cache outputs.
 .cache/
+tmp/
 dist/
 build/
 site/
 node_modules/
 __pycache__/
 *.pyc
-

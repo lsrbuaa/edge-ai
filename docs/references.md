@@ -29,7 +29,23 @@
 - arXiv: [MNN-LLM: A Generic Inference Engine for Fast Large Language Model Deployment on Mobile Devices](https://arxiv.org/abs/2506.10443)
 - arXiv: [PowerInfer-2: Fast Large Language Model Inference on a Smartphone](https://arxiv.org/abs/2406.06282)
 
+## Hardware and Platform Announcements
+
+- Apple Newsroom: [Apple unveils iPhone 17 Pro and iPhone 17 Pro Max](https://www.apple.com/newsroom/2025/09/apple-unveils-iphone-17-pro-and-iphone-17-pro-max/)
+- Qualcomm: [Snapdragon 8 Elite Gen 5](https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-elite-gen-5)
+- MediaTek: [Dimensity 9500](https://www.mediatek.com/products/smartphones/mediatek-dimensity-9500)
+
+## ASR, Translation, and Cloud Baselines
+
+- OpenAI: [Whisper](https://github.com/openai/whisper)
+- ModelScope: [FunASR](https://github.com/modelscope/FunASR)
+- Google Developers: [ML Kit on-device translation](https://developers.google.com/ml-kit/language/translation)
+- DeepL: [DeepL API](https://www.deepl.com/en/pro)
+- OpenAI: [API pricing](https://platform.openai.com/docs/pricing)
+- Anthropic: [Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- Google AI: [Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing)
+- DeepSeek: [API pricing](https://api-docs.deepseek.com/quick_start/pricing)
+
 ## License
 
 - Creative Commons: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-
